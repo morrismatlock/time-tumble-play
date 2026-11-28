@@ -125,6 +125,26 @@ function precheck(run) {
   return null;
 }
 
+/**
+ * v0.20: replays of checked runs can be watched (weekly_replay), so someone could send another
+ * player's exact buttons under their own name. Same buttons + same week + a different name = a copy.
+ * Returns a note when it is one, else null. (Fails open: if the board can't be read, it's checked as usual.)
+ */
+async function copyOf(run) {
+  if (!URL_ || !KEY || !run.week) return null;
+  try {
+    const h = { apikey: KEY }; if (KEY.startsWith('eyJ')) h.Authorization = `Bearer ${KEY}`;
+    const res = await fetch(`${URL_}/rest/v1/weekly_scores?select=run_id,name&week=eq.${encodeURIComponent(run.week)}&status=eq.verified&score=eq.${run.score}&distance=eq.${run.distance}&limit=20`, { headers: h });
+    if (!res.ok) return null;
+    for (const o of await res.json()) {
+      if (!o.run_id || o.run_id === run.run_id || String(o.name).trim().toLowerCase() === String(run.name).trim().toLowerCase()) continue;
+      const [r] = (await rpc('weekly_replay', { p_run_id: o.run_id }).catch(() => [])) ?? [];
+      if (r?.inputs && r.inputs === run.inputs) return `an exact copy of ${String(o.name).slice(0, 20)}'s checked run`;
+    }
+  } catch { /* fail open */ }
+  return null;
+}
+
 /** Verify a list of runs; `report(run, status, note, result)` is called for each. */
 export async function verifyRuns(runs, report) {
   const { chromium } = await import('playwright');
@@ -143,6 +163,8 @@ export async function verifyRuns(runs, report) {
         for (const run of list) {
           const bad = precheck(run);
           if (bad) { await report(run, 'rejected', bad, null); continue; }
+          const copy = await copyOf(run);
+          if (copy) { log(`${run.name.padEnd(16)} -> REJECTED (${copy})`); await report(run, 'rejected', copy, null); continue; }
           const t0 = Date.now();
           const res = await replay(browser, srv.url, run);
           const v = judge(run, res);
