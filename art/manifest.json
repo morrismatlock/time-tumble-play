@@ -186,7 +186,13 @@
  "lip7": "lip7.webp",
  "cloud": "cloud.webp",
  "cine_thread": "cine_thread.webp",
- "cine_dawn": "cine_dawn.webp",
- "cine_snap": "cine_snap.webp",
- "gemShard": "gemShard.webp"
+ "gemShard": "gemShard.webp",
+ "cine_bead": "cine_bead.webp",
+ "cine_mural": "cine_mural.webp",
+ "cine_exhibit": "cine_exhibit.webp",
+ "cine_swap": "cine_swap.webp",
+ "cine_uhoh": "cine_uhoh.webp",
+ "cine_unravel": "cine_unravel.webp",
+ "cine_yank": "cine_yank.webp",
+ "cine_launch": "cine_launch.webp"
 }
