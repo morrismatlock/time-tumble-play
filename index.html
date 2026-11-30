@@ -19,7 +19,7 @@
         -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
       #game { position: fixed; inset: 0; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); display: flex; align-items: center; justify-content: center; }
       #game canvas { display: block; }
-      #rotate { display: none; position: fixed; inset: 0; z-index: 20; background: #0b0820; color: #fff; font: bold 26px "Trebuchet MS", Arial, sans-serif; text-align: center; align-items: center; justify-content: center; flex-direction: column; gap: 16px; }
+      #rotate { display: none; position: fixed; inset: 0; z-index: 20; background: #0b0820; color: #fff; font: bold 26px "Trebuchet MS", Arial, sans-serif; text-align: center; align-items: center; justify-content: center; flex-direction: column; gap: 16px; padding: 0 20px; }
       #rotate .phone { width: 46px; height: 78px; border: 4px solid #7ff9ff; border-radius: 10px; animation: turn 1.6s ease-in-out infinite; }
       @keyframes turn { 0%, 30% { transform: rotate(0deg); } 60%, 100% { transform: rotate(-90deg); } }
       @media (orientation: portrait) and (pointer: coarse) { #rotate { display: flex; } }
@@ -42,7 +42,7 @@
       #loading .msg { font-size: 15px; color: #c8f8ff; opacity: .85; min-height: 18px; }
       @keyframes draw { 0% { stroke-dashoffset: 600; } 60%, 100% { stroke-dashoffset: 0; } }
     </style>
-    <script type="module" crossorigin src="./assets/index-CXM9sTsl.js"></script>
+    <script type="module" crossorigin src="./assets/index-W2Th_O4M.js"></script>
   </head>
   <body>
     <div id="game"></div>
