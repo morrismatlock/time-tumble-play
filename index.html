@@ -1,6 +1,21 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script data-claude-mute>
+      // Silent when Claude tests the game: add ?mute to the URL. Automated test browsers (webdriver) are always silent.
+      (function () { try {
+        if (!new URLSearchParams(location.search).has('mute') && !navigator.webdriver) return;
+        var A = window.AudioContext || window.webkitAudioContext;
+        if (A) {
+          var M = class extends A { constructor(o) { super(o); var g = super.createGain(); g.gain.value = 0; g.connect(super.destination);
+            Object.defineProperty(this, 'destination', { get: function () { return g; } }); } };
+          window.AudioContext = M; window.webkitAudioContext = M;
+        }
+        var play = HTMLMediaElement.prototype.play;
+        HTMLMediaElement.prototype.play = function () { this.muted = true; return play.apply(this, arguments); };
+        window.speechSynthesis && (window.speechSynthesis.speak = function () {});
+      } catch (e) {} })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#0b0820" />
@@ -42,7 +57,7 @@
       #loading .msg { font-size: 15px; color: #c8f8ff; opacity: .85; min-height: 18px; }
       @keyframes draw { 0% { stroke-dashoffset: 600; } 60%, 100% { stroke-dashoffset: 0; } }
     </style>
-    <script type="module" crossorigin src="./assets/index-CPG2m2PL.js"></script>
+    <script type="module" crossorigin src="./assets/index-DGegQ77f.js"></script>
   </head>
   <body>
     <div id="game"></div>
