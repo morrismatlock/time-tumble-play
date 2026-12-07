@@ -260,5 +260,15 @@
  "herd3": "herd3.webp",
  "herd4": "herd4.webp",
  "herd5": "herd5.webp",
- "herd6": "herd6.webp"
+ "herd6": "herd6.webp",
+ "p_hsBody_hs_black": "p_hsBody_hs_black.webp",
+ "p_hsBody_hs_destrier": "p_hsBody_hs_destrier.webp",
+ "p_hsHead_hs_black": "p_hsHead_hs_black.webp",
+ "p_hsHead_hs_destrier": "p_hsHead_hs_destrier.webp",
+ "p_jpPack_jp_brass": "p_jpPack_jp_brass.webp",
+ "p_jpPack_jp_rocket": "p_jpPack_jp_rocket.webp",
+ "p_shHull_sh_ghost": "p_shHull_sh_ghost.webp",
+ "p_shHull_sh_sloop": "p_shHull_sh_sloop.webp",
+ "p_shSail_sh_ghost": "p_shSail_sh_ghost.webp",
+ "p_shSail_sh_sloop": "p_shSail_sh_sloop.webp"
 }
