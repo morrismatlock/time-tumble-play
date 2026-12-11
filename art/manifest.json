@@ -270,5 +270,15 @@
  "p_shHull_sh_ghost": "p_shHull_sh_ghost.webp",
  "p_shHull_sh_sloop": "p_shHull_sh_sloop.webp",
  "p_shSail_sh_ghost": "p_shSail_sh_ghost.webp",
- "p_shSail_sh_sloop": "p_shSail_sh_sloop.webp"
+ "p_shSail_sh_sloop": "p_shSail_sh_sloop.webp",
+ "p_trap_chariot": "p_trap_chariot.webp",
+ "p_trap_iceledge": "p_trap_iceledge.webp",
+ "p_trap_icicle": "p_trap_icicle.webp",
+ "p_trap_laserpylon": "p_trap_laserpylon.webp",
+ "p_trap_pendulum": "p_trap_pendulum.webp",
+ "p_trap_piston": "p_trap_piston.webp",
+ "p_trap_portcullis": "p_trap_portcullis.webp",
+ "p_trap_scorpion": "p_trap_scorpion.webp",
+ "p_trap_ship": "p_trap_ship.webp",
+ "p_trap_trolley": "p_trap_trolley.webp"
 }
