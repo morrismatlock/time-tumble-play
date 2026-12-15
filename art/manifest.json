@@ -280,5 +280,17 @@
  "p_trap_portcullis": "p_trap_portcullis.webp",
  "p_trap_scorpion": "p_trap_scorpion.webp",
  "p_trap_ship": "p_trap_ship.webp",
- "p_trap_trolley": "p_trap_trolley.webp"
+ "p_trap_trolley": "p_trap_trolley.webp",
+ "p_rdCrab": "p_rdCrab.webp",
+ "p_rdDino0": "p_rdDino0.webp",
+ "p_rdDino1": "p_rdDino1.webp",
+ "p_rdDino2": "p_rdDino2.webp",
+ "p_rdDino3": "p_rdDino3.webp",
+ "p_rdDino4": "p_rdDino4.webp",
+ "p_rdKraken": "p_rdKraken.webp",
+ "p_rdSerpent": "p_rdSerpent.webp",
+ "p_rdTender": "p_rdTender.webp",
+ "p_rdTreb": "p_rdTreb.webp",
+ "p_rdWhale": "p_rdWhale.webp",
+ "p_rdWing": "p_rdWing.webp"
 }
