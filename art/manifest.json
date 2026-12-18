@@ -311,5 +311,19 @@
  "p_rdTown_sky": "p_rdTown_sky.webp",
  "p_rdTown_temple": "p_rdTown_temple.webp",
  "p_rdTown_tower": "p_rdTown_tower.webp",
- "p_rdViaduct": "p_rdViaduct.webp"
+ "p_rdViaduct": "p_rdViaduct.webp",
+ "p_rdBoot": "p_rdBoot.webp",
+ "p_rdTown_factory": "p_rdTown_factory.webp",
+ "p_rdTown_hut": "p_rdTown_hut.webp",
+ "p_rdTown_icetower": "p_rdTown_icetower.webp",
+ "p_rdTown_igloo": "p_rdTown_igloo.webp",
+ "p_rdTown_lighthouse": "p_rdTown_lighthouse.webp",
+ "p_rdTown_mudhouse": "p_rdTown_mudhouse.webp",
+ "p_rdTown_neon": "p_rdTown_neon.webp",
+ "p_rdTown_obelisk": "p_rdTown_obelisk.webp",
+ "p_rdTown_pyramid": "p_rdTown_pyramid.webp",
+ "p_rdTown_ruin": "p_rdTown_ruin.webp",
+ "p_rdTown_shack": "p_rdTown_shack.webp",
+ "p_rdTown_stilthut": "p_rdTown_stilthut.webp",
+ "p_rdTown_villa": "p_rdTown_villa.webp"
 }
