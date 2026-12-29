@@ -16,6 +16,24 @@
         window.speechSynthesis && (window.speechSynthesis.speak = function () {});
       } catch (e) {} })();
     </script>
+    <script>
+      // The game's code didn't arrive (or is taking very long): say so and offer another go, instead of "Loading…" for ever.
+      (function () {
+        function retry(msg) {
+          var el = document.getElementById('loading');
+          if (!el || window.__ttCode || el.querySelector('.retry')) return;
+          el.querySelector('.msg').textContent = msg;
+          var b = document.createElement('button');
+          b.className = 'retry'; b.type = 'button'; b.textContent = 'TRY AGAIN';
+          b.onclick = function () { location.reload(); };
+          el.appendChild(b);
+        }
+        window.addEventListener('error', function (e) {
+          if (e.target && e.target.tagName === 'SCRIPT') retry("The game couldn't load. Check your connection.");
+        }, true);
+        setTimeout(function () { retry('This is taking a while. Check your connection.'); }, 30000);
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#0b0820" />
@@ -55,9 +73,12 @@
       #loading .bar { width: min(420px, 70vw); height: 8px; border-radius: 99px; background: rgba(255,255,255,.12); overflow: hidden; }
       #loading .bar i { display: block; height: 100%; width: 4%; border-radius: 99px; background: linear-gradient(90deg, #ffb020, #ffe066); transition: width .3s ease; }
       #loading .msg { font-size: 15px; color: #c8f8ff; opacity: .85; min-height: 18px; }
+      #loading .retry { font: bold 18px "Trebuchet MS", Arial, sans-serif; color: #1c1238; background: #ffe066; border: 0; border-radius: 999px; padding: 12px 28px; }
+      #lostpicture { position: fixed; inset: 0; z-index: 19; display: flex; flex-direction: column; gap: 18px; align-items: center; justify-content: center; text-align: center; padding: 24px; background: #0b0820; color: #c8f8ff; font: 20px "Trebuchet MS", Arial, sans-serif; }
+      #lostpicture button { font: bold 18px "Trebuchet MS", Arial, sans-serif; color: #1c1238; background: #ffe066; border: 0; border-radius: 999px; padding: 12px 28px; }
       @keyframes draw { 0% { stroke-dashoffset: 600; } 60%, 100% { stroke-dashoffset: 0; } }
     </style>
-    <script type="module" crossorigin src="./assets/main-CKwT9KYb.js"></script>
+    <script type="module" crossorigin src="./assets/main-BNfCAenV.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/segments-DIJyRTwN.js">
   </head>
   <body>
