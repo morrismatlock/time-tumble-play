@@ -51,7 +51,7 @@
     <style>
       html, body { margin: 0; padding: 0; height: 100%; height: 100dvh; background: #0b0820; overflow: hidden; touch-action: none; overscroll-behavior: none; position: fixed; width: 100%;
         -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
-      #game { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100dvh; display: flex; overflow: hidden; align-items: center; justify-content: center; }
+      #game { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; } /* (Phaser centres the canvas itself: centring it here too put it off-centre in odd-shaped windows) */
       #game canvas { display: block; }
       #rotate { display: none; position: fixed; inset: 0; z-index: 20; background: #0b0820; color: #fff; font: bold 26px "Trebuchet MS", Arial, sans-serif; text-align: center; align-items: center; justify-content: center; flex-direction: column; gap: 16px; padding: 0 20px; }
       #rotate .phone { width: 46px; height: 78px; border: 4px solid #7ff9ff; border-radius: 10px; animation: turn 1.6s ease-in-out infinite; }
@@ -79,8 +79,8 @@
       #lostpicture button { font: bold 18px "Trebuchet MS", Arial, sans-serif; color: #1c1238; background: #ffe066; border: 0; border-radius: 999px; padding: 12px 28px; }
       @keyframes draw { 0% { stroke-dashoffset: 600; } 60%, 100% { stroke-dashoffset: 0; } }
     </style>
-    <script type="module" crossorigin src="./assets/main-I6dVq0CQ.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/segments-DIJyRTwN.js">
+    <script type="module" crossorigin src="./assets/main-C1J2zoty.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/segments-ViEtIGo-.js">
   </head>
   <body>
     <div id="game"></div>

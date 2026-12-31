@@ -41,7 +41,9 @@
       label.f { font-size: 14px; color: var(--dim); }
       .status { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
       .status b { color: var(--gold); }
-      .msg { padding: 10px 12px; border-radius: 10px; margin: 10px 0; font-size: 15px; }
+      /* (fixed at the bottom: always in view, and it never pushes the switches from under your finger) */
+      .msg { padding: 12px 14px; border-radius: 10px; font-size: 15px; position: fixed; z-index: 5; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); max-width: 640px; margin: 0 auto; box-shadow: 0 4px 18px #000a; cursor: pointer; }
+      .oneline { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .msg.err { background: #4a1420; } .msg.ok { background: #143a20; }
       code, pre { background: #0d0a20; border: 1px solid var(--line); border-radius: 8px; padding: 8px; display: block; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
       details > summary { cursor: pointer; font-weight: 700; color: var(--gold); font-size: 19px; }
@@ -50,10 +52,10 @@
       .top button { padding: 6px 10px; font-size: 14px; white-space: nowrap; }
       [hidden] { display: none !important; }
     </style>
-    <script type="module" crossorigin src="./assets/control-CMD9dTuo.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/segments-DIJyRTwN.js">
+    <script type="module" crossorigin src="./assets/control-D39pmHRN.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/segments-ViEtIGo-.js">
   </head>
   <body>
-    <main id="app"><p>Loading the control centre…</p></main>
+    <main id="app"><p>Loading the control centre…</p></main>
   </body>
 </html>
